@@ -75,7 +75,7 @@ export interface Restaurant {
   - Website URL: https://script.google.com/macros/s/AKfycbwiEKW1OV5EPb6cI8mm0f07wByo9B9xqIPdEcjZ2zgKRifhoE7hrnnASo4WsEVk5bSm/exec?hl
   - JSON API URL:
     ```
-    https://script.googleusercontent.com/a/macros/yle.fi/echo?user_content_key=AUkAhnT31DSF89GRyUPebcLX_oJz-Rkt0nXafVj3zNmfFHp8lvswkQTsNaHMrCG-lqxGmFaZIVDoRxEMxxamGgv-BmUXRUG-6Pd8NEdojaaKbu0Rj7vhaA698QYzWqv3O8pdDP06mxy_G235MxmF39xKmNWdzmgmOcZ0imeygA3tFSiXtstBnbwuoq8r9vZ4D8hAlz3EPBRtRAb323qQTqS2uphOR9KG5r63DY012Uq4p-9JQrGmOZ7O7PSZkGqdkXVzFp107HeJuz6jK11ikPvf8AppO0-Df8D_GAsh75a0NnMfXiVa8FV1-bf8YSN-Ww&lib=Mj9QMBIRZJsNk6tjp-CZc2vk6ee82Q7eC
+    https://script.google.com/macros/s/AKfycbwVJ4jCRkkkWg6M5mMT7rdnbOndrNNDAZFeyIMfdKzXUmIJJPdYVE22/exec?r=menu
     ```
   - See sample response data in ./huoltamo-api-sample-response-data.json
 
@@ -83,7 +83,7 @@ export interface Restaurant {
   - Website URL: https://nordrest.fi/restaurang/yle-studio10/#ruokalista
   - JSON API URL:
     ```
-    https://script.googleusercontent.com/a/macros/yle.fi/echo?user_content_key=AUkAhnT31DSF89GRyUPebcLX_oJz-Rkt0nXafVj3zNmfFHp8lvswkQTsNaHMrCG-lqxGmFaZIVDoRxEMxxamGgv-BmUXRUG-6Pd8NEdojaaKbu0Rj7vhaA698QYzWqv3O8pdDP06mxy_G235MxmF39xKmNWdzmgmOcZ0imeygA3tFSiXtstBnbwuoq8r9vZ4D8hAlz3EPBRtRAb323qQTqS2uphOR9KG5r63DY012Uq4p-9JQrGmOZ7O7PSZkGqdkXVzFp107HeJuz6jK11ikPvf8AppO0-Df8D_GAsh75a0NnMfXiVa8FV1-bf8YSN-Ww&lib=Mj9QMBIRZJsNk6tjp-CZc2vk6ee82Q7eC
+    https://script.google.com/macros/s/AKfycbwVJ4jCRkkkWg6M5mMT7rdnbOndrNNDAZFeyIMfdKzXUmIJJPdYVE22/exec?r=menu
     ```
   - See sample response data in ./huoltamo-api-sample-response-data.json
 
@@ -91,7 +91,7 @@ export interface Restaurant {
   - Website URL: https://script.google.com/macros/s/AKfycbwiEKW1OV5EPb6cI8mm0f07wByo9B9xqIPdEcjZ2zgKRifhoE7hrnnASo4WsEVk5bSm/exec?hl
   - JSON API URL:
     ```
-    https://script.googleusercontent.com/a/macros/yle.fi/echo?user_content_key=AUkAhnT31DSF89GRyUPebcLX_oJz-Rkt0nXafVj3zNmfFHp8lvswkQTsNaHMrCG-lqxGmFaZIVDoRxEMxxamGgv-BmUXRUG-6Pd8NEdojaaKbu0Rj7vhaA698QYzWqv3O8pdDP06mxy_G235MxmF39xKmNWdzmgmOcZ0imeygA3tFSiXtstBnbwuoq8r9vZ4D8hAlz3EPBRtRAb323qQTqS2uphOR9KG5r63DY012Uq4p-9JQrGmOZ7O7PSZkGqdkXVzFp107HeJuz6jK11ikPvf8AppO0-Df8D_GAsh75a0NnMfXiVa8FV1-bf8YSN-Ww&lib=Mj9QMBIRZJsNk6tjp-CZc2vk6ee82Q7eC
+    https://script.google.com/macros/s/AKfycbwVJ4jCRkkkWg6M5mMT7rdnbOndrNNDAZFeyIMfdKzXUmIJJPdYVE22/exec?r=menu
     ```
   - See sample response data in ./huoltamo-api-sample-response-data.json
 
