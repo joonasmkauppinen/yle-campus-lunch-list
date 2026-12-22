@@ -1,7 +1,7 @@
 import type { ParsedMenuItem } from "@acme/shared-types";
 
 export const INTRA_DEFAULT_API_URL =
-  "https://script.googleusercontent.com/a/macros/yle.fi/echo?user_content_key=AUkAhnT31DSF89GRyUPebcLX_oJz-Rkt0nXafVj3zNmfFHp8lvswkQTsNaHMrCG-lqxGmFaZIVDoRxEMxxamGgv-BmUXRUG-6Pd8NEdojaaKbu0Rj7vhaA698QYzWqv3O8pdDP06mxy_G235MxmF39xKmNWdzmgmOcZ0imeygA3tFSiXtstBnbwuoq8r9vZ4D8hAlz3EPBRtRAb323qQTqS2uphOR9KG5r63DY012Uq4p-9JQrGmOZ7O7PSZkGqdkXVzFp107HeJuz6jK11ikPvf8AppO0-Df8D_GAsh75a0NnMfXiVa8FV1-bf8YSN-Ww&lib=Mj9QMBIRZJsNk6tjp-CZc2vk6ee82Q7eC";
+  "https://script.google.com/macros/s/AKfycbwVJ4jCRkkkWg6M5mMT7rdnbOndrNNDAZFeyIMfdKzXUmIJJPdYVE22/exec?r=menu";
 
 export type IntraRestaurantId = "huoltamo" | "studio-10" | "piccolo";
 
